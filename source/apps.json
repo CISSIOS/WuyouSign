@@ -3,9 +3,9 @@
   "identifier": "top.wuyouqian.official",
   "subtitle": "无忧签官方发布",
   "description": "无忧签自己的应用源：这里只放官方构建。安装包用你自己的 Apple ID 重签，7 天后需要回来续一次。",
-  "iconURL": "https://github.com/CISSIOS/WuyouSign/raw/main/source/icon.png",
+  "iconURL": "https://wuyouqian.top/site/apple-touch-icon.png?v=2",
   "website": "https://github.com/CISSIOS/WuyouSign",
-  "tintColor": "#1F6FEB",
+  "tintColor": "#C2A377",
   "featuredApps": [
     "com.wuyouqian.WuyouSign"
   ],
@@ -16,8 +16,8 @@
       "developerName": "无忧签",
       "subtitle": "用免费 Apple ID 给 iPhone 装应用，不用电脑",
       "localizedDescription": "免电脑配对、连接通道自检、免费证书签名与续签。iOS 16 及更早需要电脑导出一次配对文件。",
-      "iconURL": "https://github.com/CISSIOS/WuyouSign/raw/main/source/icon.png",
-      "tintColor": "#1F6FEB",
+      "iconURL": "https://wuyouqian.top/site/apple-touch-icon.png?v=2",
+      "tintColor": "#C2A377",
       "category": "utilities",
       "version": "8.2.1",
       "versionDate": "2026-11-25T03:32:55+08:00",
