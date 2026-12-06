@@ -31,5 +31,6 @@
   "name": "无忧签官方源",
   "subtitle": "无忧签官方发布",
   "tintColor": "#C2A377",
-  "website": "https://github.com/CISSIOS/WuyouSign"
+  "website": "https://github.com/CISSIOS/WuyouSign",
+  "_check": "push-test"
 }
