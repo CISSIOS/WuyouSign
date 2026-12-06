@@ -19,14 +19,14 @@
       "iconURL": "https://wuyouqian.top/site/apple-touch-icon.png",
       "tintColor": "#C2A377",
       "category": "utilities",
-      "version": "8.2.1",
-      "versionDate": "2026-11-25T03:32:55+08:00",
-      "versionDescription": "新增「添加源」页导入 IPA 并签名安装；支持 GBox 明文 appRepositories 源；修复续签匹配不到应用、续签失败静默、iOS 16 免电脑配对白等 150 秒、断连被误报成 VPN 异常；新增手动导入源包。",
-      "downloadURL": "https://github.com/CISSIOS/WuyouSign/releases/download/v8.2.1/WuyouSign_8.2.1.ipa",
-      "size": 11599435,
+      "version": "9.9.37",
+      "versionDate": "2026-12-07T00:27:00+08:00",
+      "versionDescription": "图标加载又调快一档：慢图床以前失败三次就把整站图标全改成首字，现在改成失败只跳过直连、改走站内代理，图标自己会补上来；首屏等 1.5 秒还没出来的，直接让后台先去拉，滑走再回来就能看到真图标。国内快的源有 12 个并发在跑，不再被慢站堵在后面排队。签名前多了一道检查：碰上 App Store 加密包会直接说清楚这个包装了会闪退，不再白装一次才发现打不开。",
+      "downloadURL": "https://wuyouqian.top/download/latest-ios.ipa.zip",
+      "size": 13414587,
       "minOSVersion": "15.0",
       "wuyouqian": {
-        "build": 8210,
+        "build": 9937,
         "channel": "stable",
         "note": "签名到期时间由客户端从装好的描述文件里读，不在这里写死。"
       }
