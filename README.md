@@ -10,10 +10,12 @@
   <img src="https://img.shields.io/badge/iOS-15.0%2B-1a1a1a?style=flat-square" alt="iOS 15.0+">
   <img src="https://img.shields.io/badge/engine-Go-C2A377?style=flat-square" alt="Go engine">
   <img src="https://img.shields.io/github/v/release/CISSIOS/WuyouSign?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=C2A377&style=flat-square" alt="Release">
+  <a href="https://qm.qq.com/q/IbhkTsaS8E"><img src="https://img.shields.io/badge/QQ%E7%BE%A4-884822696-1a1a1a?style=flat-square&logo=tencentqq&logoColor=C2A377" alt="QQ 群 884822696"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/CISSIOS/WuyouSign/releases/latest">下载</a> ·
+  <a href="https://qm.qq.com/q/IbhkTsaS8E">交流群</a> ·
   <a href="https://github.com/CISSIOS/WuyouSign/issues/new/choose">反馈问题</a> ·
   <a href="https://wuyouqian.top">官网</a>
 </p>
@@ -281,6 +283,12 @@ Bug 模板里那几项请一定填，缺了很难定位：
 3. 出问题的是哪一步：配对、装应用、续签、连接通道
 4. 「设置 → 诊断日志」里相关的几行，Apple ID 记得打码
 5. 报错弹窗或界面异常的截图
+
+## 官方交流群
+
+QQ 群 **884822696**：[点此直接加群](https://qm.qq.com/q/IbhkTsaS8E)
+
+群里做三件事：发版当天同步版本号和改了什么、签名与续签报错一起对着日志定位、多账号和名额问题现场答疑。Issue 用来留档和跟进，群里适合快问快答——两边的结论会互相同步，不用担心问了两处对不上。
 
 ## 仓库里有什么
 
