@@ -1,35 +1,35 @@
 {
-  "name": "无忧签官方源",
-  "identifier": "top.wuyouqian.official",
-  "subtitle": "无忧签官方发布",
-  "description": "无忧签自己的应用源：这里只放官方构建。安装包用你自己的 Apple ID 重签，7 天后需要回来续一次。",
-  "iconURL": "https://wuyouqian.top/site/apple-touch-icon.png",
-  "website": "https://github.com/CISSIOS/WuyouSign",
-  "tintColor": "#C2A377",
-  "featuredApps": [
-    "com.wuyouqian.WuyouSign"
-  ],
   "apps": [
     {
-      "name": "无忧签",
       "bundleIdentifier": "com.wuyouqian.WuyouSign",
-      "developerName": "无忧签",
-      "subtitle": "用免费 Apple ID 给 iPhone 装应用，不用电脑",
-      "localizedDescription": "免电脑配对、连接通道自检、免费证书签名与续签。iOS 16 及更早需要电脑导出一次配对文件。",
-      "iconURL": "https://wuyouqian.top/site/apple-touch-icon.png",
-      "tintColor": "#C2A377",
       "category": "utilities",
-      "version": "9.9.37",
-      "versionDate": "2026-12-07T00:27:00+08:00",
-      "versionDescription": "图标加载又调快一档：慢图床以前失败三次就把整站图标全改成首字，现在改成失败只跳过直连、改走站内代理，图标自己会补上来；首屏等 1.5 秒还没出来的，直接让后台先去拉，滑走再回来就能看到真图标。国内快的源有 12 个并发在跑，不再被慢站堵在后面排队。签名前多了一道检查：碰上 App Store 加密包会直接说清楚这个包装了会闪退，不再白装一次才发现打不开。",
+      "developerName": "无忧签",
       "downloadURL": "https://wuyouqian.top/download/latest-ios.ipa.zip",
-      "size": 13414587,
+      "iconURL": "https://wuyouqian.top/site/apple-touch-icon.png",
+      "localizedDescription": "免电脑配对、连接通道自检、免费证书签名与续签。iOS 16 及更早需要电脑导出一次配对文件。",
       "minOSVersion": "15.0",
+      "name": "无忧签",
+      "size": 13414751,
+      "subtitle": "用免费 Apple ID 给 iPhone 装应用，不用电脑",
+      "tintColor": "#C2A377",
+      "version": "9.9.38",
+      "versionDate": "2026-12-07T00:31:02+08:00",
+      "versionDescription": "「无忧签官方源」改成直接读官网，往后发新版当天源里就是新版，不用等 GitHub 那份文件手动更新。原来那个 GitHub 地址留作备用入口。图标加载接着上一版往下调：慢图床的图标失败后不再整片等五分钟，会自己换条线路补上来；国内快的源同时跑 12 个，前面几个慢的不再堵着后面的。签名前会先认一下包是不是 App Store 加密版，是的话直接告诉你这个包装了会闪退，不浪费一次安装。",
       "wuyouqian": {
-        "build": 9937,
+        "build": 9938,
         "channel": "stable",
         "note": "签名到期时间由客户端从装好的描述文件里读，不在这里写死。"
       }
     }
-  ]
+  ],
+  "description": "无忧签自己的应用源：这里只放官方构建。安装包用你自己的 Apple ID 重签，7 天后需要回来续一次。",
+  "featuredApps": [
+    "com.wuyouqian.WuyouSign"
+  ],
+  "iconURL": "https://wuyouqian.top/site/apple-touch-icon.png",
+  "identifier": "top.wuyouqian.official",
+  "name": "无忧签官方源",
+  "subtitle": "无忧签官方发布",
+  "tintColor": "#C2A377",
+  "website": "https://github.com/CISSIOS/WuyouSign"
 }
