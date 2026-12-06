@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="source/icon.png" width="104" alt="无忧签">
+  <img src="source/icon.png" width="160" alt="无忧签">
 </p>
 
 <h1 align="center">无忧签</h1>
