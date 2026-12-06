@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="source/icon.png" width="160" alt="无忧签">
+  <img src="source/icon-blackgold.png" width="160" alt="无忧签">
 </p>
 
 <h1 align="center">无忧签</h1>
@@ -107,7 +107,7 @@ Bug 模板里那几项请一定填，缺了很难定位：
 
 ```
 source/apps.json          官方源包，可以直接手动导入
-source/icon.png           源图标
+source/icon-blackgold.png  源图标
 .github/ISSUE_TEMPLATE/   问题反馈模板
 .github/workflows/        推 tag 时自动把上线版本挂到 Release
 tools/gen-source.py       早期生成源包的脚本，现在由官网动态生成
