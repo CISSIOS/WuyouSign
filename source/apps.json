@@ -9,14 +9,14 @@
       "localizedDescription": "免电脑配对、连接通道自检、免费证书签名与续签。iOS 16 及更早需要电脑导出一次配对文件。",
       "minOSVersion": "15.0",
       "name": "无忧签",
-      "size": 13423578,
+      "size": 13547740,
       "subtitle": "用免费 Apple ID 给 iPhone 装应用，不用电脑",
       "tintColor": "#C2A377",
-      "version": "9.9.40",
-      "versionDate": "2026-12-07T01:29:50+08:00",
-      "versionDescription": "签名前可以选择用哪个 Apple ID：应用详情页「获取」上面多了一行「签名账号」，点开就是所有登录过的账号，每个标着已签几个应用、哪个是主账号。已装过的应用默认落在原来的账号上，旁边写着「沿用原账号，续签也用它」。手动改成别的号会当场提示换号等于换应用、原来的数据读不到。续签仍然按应用当初的签名账号自动跑，多账号混着用不会串，也不用每次手动选。",
+      "version": "9.9.41",
+      "versionDate": "2026-12-07T23:16:36+08:00",
+      "versionDescription": "本次修复：；1) 带补丁的游戏（iOSGods 类）装上点开就闪退——根因是签名引擎漏签了包里权限为 644 的 .dylib，引擎按可执行位判断代码，把 Myiosgods.dylib、libpassionrift.dylib 当成了普通资源。现在按后缀一律纳入签名。2) 文件 App 里点 ipa 不出现「无忧签」——之前用导出类型自造了 com.wuyouqian.ipa，改成导入系统 ipa 类型（com.apple.itunes.ipa / com.apple.itext.ipa），推荐位恢复。3) 版本号更新到 9.9.41。",
       "wuyouqian": {
-        "build": 9940,
+        "build": 9941,
         "channel": "stable",
         "note": "签名到期时间由客户端从装好的描述文件里读，不在这里写死。"
       }
