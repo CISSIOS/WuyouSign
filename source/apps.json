@@ -9,14 +9,14 @@
       "localizedDescription": "免电脑配对、连接通道自检、免费证书签名与续签。iOS 16 及更早需要电脑导出一次配对文件。",
       "minOSVersion": "15.0",
       "name": "无忧签",
-      "size": 13889159,
+      "size": 13946424,
       "subtitle": "用免费 Apple ID 给 iPhone 装应用，不用电脑",
       "tintColor": "#C2A377",
-      "version": "9.9.50",
+      "version": "9.9.51",
       "versionDate": "2026-12-07T23:16:36+08:00",
-      "versionDescription": "推荐源从 15 条扩到 19 条：新增 Quantum 模拟器合集（38 应用）、WuXu 应用库++（36 应用）、AltStore 测试源（3）、SideStore 官方源（1）。全部经真机逐条解析验证：Quantum 38、WuXu 36、AltStore Alpha 3，条条带真实下载地址。国内备用源实测不合格（域名挂、或上千条里只有个位数带 .ipa 直链），一条没收，避免商店看着满、点开全装不上。上一版修复保留：动态徽章、体积探测、图标按版本换新、源 -999 不再误报。版本 9.9.50",
+      "versionDescription": "新增「批量添加源」：一次贴一整段文字（每行一条、混着中文备注也行），自动挑链接、逐条添加，每条给结果（N 个应用 / 失败原因）。入口：源页 + → 源地址卡片下方「批量添加源」。链接抽取不按标点切词，「远梦：https://…」这种写法也能完整识别；重复链接自动去重。推荐源共 19 条（新增 Quantum 38、WuXu 36、AltStore 测试源 3、SideStore 官方 1，全部真机解析通过）。版本 9.9.51",
       "wuyouqian": {
-        "build": 9950,
+        "build": 9951,
         "channel": "stable",
         "note": "签名到期时间由客户端从装好的描述文件里读，不在这里写死。"
       }
