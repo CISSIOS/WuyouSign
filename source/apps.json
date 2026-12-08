@@ -9,14 +9,14 @@
       "localizedDescription": "免电脑配对、连接通道自检、免费证书签名与续签。iOS 16 及更早需要电脑导出一次配对文件。",
       "minOSVersion": "15.0",
       "name": "无忧签",
-      "size": 13958697,
+      "size": 13959590,
       "subtitle": "用免费 Apple ID 给 iPhone 装应用，不用电脑",
       "tintColor": "#C2A377",
-      "version": "9.9.53",
+      "version": "9.9.54",
       "versionDate": "2026-12-07T23:16:36+08:00",
-      "versionDescription": "批量添加页两处修好了：①键盘条那个「收起键盘」重做成金色胶囊，不再是系统默认那行小蓝字；②「关闭」点不动的根因是「批量页」原来是叠在「添加」页弹层上的第二层弹层，iOS 上第二层弹层经常关不掉——现在改成「添加」页里正常的一层页面，关闭＝直接退出，不会再卡住。商店：看应用介绍后返回列表，不再瞬间跳回顶部，停在刚才那一屏。版本 9.9.53",
+      "versionDescription": "推荐源 19 → 22 条，新增三条全部在真机上 --parse-source 跑过：；· AltStore 官方合集：AltStore / Delta / Clip 正式版与测试版，8 个；· Burrito 模拟器源：iNDS / UTM / Provenance / Thermometer 等 7 个；· LiveContainer 源：免签名多开容器；版本 9.9.54",
       "wuyouqian": {
-        "build": 9953,
+        "build": 9954,
         "channel": "stable",
         "note": "签名到期时间由客户端从装好的描述文件里读，不在这里写死。"
       }
