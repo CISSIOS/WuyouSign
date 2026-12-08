@@ -9,14 +9,14 @@
       "localizedDescription": "免电脑配对、连接通道自检、免费证书签名与续签。iOS 16 及更早需要电脑导出一次配对文件。",
       "minOSVersion": "15.0",
       "name": "无忧签",
-      "size": 13961385,
+      "size": 13962471,
       "subtitle": "用免费 Apple ID 给 iPhone 装应用，不用电脑",
       "tintColor": "#C2A377",
-      "version": "9.9.55",
+      "version": "9.9.56",
       "versionDate": "2026-12-07T23:16:36+08:00",
-      "versionDescription": "扩大扫源之后的结论：国内 25 个候选整批扫完，没有还能用的——域名挂一批、返回 HTML 一批、只给加密 appstore_v1（协议层解不开）一批、573 条里只有 1 条直链一批。这轮加的是 4 个真机逐条通过验证的国外源：Odyssey/Taurine 越狱源、Laoalts（Wayfurther）、PokeMMO 官方源、iTorrent 源。推荐源 22 → 26 条。版本 9.9.55",
+      "versionDescription": "这轮把国内源彻底查了一遍：6 份中文源清单（含一份 40 多条的「轻松签软件源」）、GitHub 代码搜索，累计 60 多个域名逐个实测。结论是国内源 2025 年后基本全换成加密格式，明文条目已经没有了。对应地改了解析器：碰到 {\"appstore\": \"密文\"} 或 {\"appstore_v1\": \"密文\"} 时直接说明「这是国内签名站的加密源，密钥在签名 App 里，当前版本不支持解密」，不再笼统报「格式不对」，也不会让你以为是网络问题反复刷。版本 9.9.56",
       "wuyouqian": {
-        "build": 9955,
+        "build": 9956,
         "channel": "stable",
         "note": "签名到期时间由客户端从装好的描述文件里读，不在这里写死。"
       }
