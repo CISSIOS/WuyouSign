@@ -9,14 +9,14 @@
       "localizedDescription": "免电脑配对、连接通道自检、免费证书签名与续签。iOS 16 及更早需要电脑导出一次配对文件。",
       "minOSVersion": "15.0",
       "name": "无忧签",
-      "size": 13850070,
+      "size": 13852195,
       "subtitle": "用免费 Apple ID 给 iPhone 装应用，不用电脑",
       "tintColor": "#C2A377",
-      "version": "9.9.47",
+      "version": "9.9.48",
       "versionDate": "2026-12-07T23:16:36+08:00",
-      "versionDescription": "商店源列表：刷新成功后不再保留上一次的错误，源修好了就不再显示「cancelled」等英文原始错误。历史脏数据：启动时把老版本写进源记录的英文错误换成一行中文说明（如「上次刷新被系统取消，点「⋯ → 刷新」重试」）。商店卡片：BETA 徽章改为与标题基线对齐，长名字不再被徽章压住。页面底部：四个标签页的滚动内容补了底部安全区留白，最后一行不会被 iOS 26 悬浮标签栏挡住。安装清单：OTA 清单补上 display-image，安装弹窗显示应用图标。版本号更新到 9.9.47",
+      "versionDescription": "源格式兼容：兼容 ESign 系的第二套下载字段（down / url / ipa），这类源不再出现「一个应用都没有」。可安装性过滤：源里混进来的 dylib 插件包、deb、企业签 plist、网盘转存页一律不进列表，不再出现点了装不上的条目。GBox：只收 ipa 直链（appPackage）；只有 plist 的条目跳过。加密/授权源会在加源时直接说明原因。同名去重：ESign/GBox 源里同一应用的多份历史包只留最新一条。推荐源新增：PojavLauncher 启动器、Manic EMU 模拟器。版本号更新到 9.9.48",
       "wuyouqian": {
-        "build": 9947,
+        "build": 9948,
         "channel": "stable",
         "note": "签名到期时间由客户端从装好的描述文件里读，不在这里写死。"
       }
