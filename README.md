@@ -4,17 +4,18 @@
 
 <h1 align="center">无忧签</h1>
 
-<p align="center">用自己的 Apple ID，在 iPhone 上签名、安装、续签应用</p>
+<p align="center">用自己的 Apple ID，在 iPhone 和 Mac 上签名、安装、续签应用</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/iOS-15.0%2B-1a1a1a?style=flat-square" alt="iOS 15.0+">
+  <img src="https://img.shields.io/badge/macOS-14.0%2B-1a1a1a?style=flat-square" alt="macOS 14.0+">
   <img src="https://img.shields.io/badge/engine-Go-C2A377?style=flat-square" alt="Go engine">
   <img src="https://img.shields.io/github/v/release/CISSIOS/WuyouSign?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=C2A377&style=flat-square" alt="Release">
   <a href="https://qm.qq.com/q/IbhkTsaS8E"><img src="https://img.shields.io/badge/QQ%E7%BE%A4-884822696-1a1a1a?style=flat-square&logo=tencentqq&logoColor=C2A377" alt="QQ 群 884822696"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/CISSIOS/WuyouSign/releases/latest">下载</a> ·
+  <a href="#下载">下载</a> ·
   <a href="https://qm.qq.com/q/IbhkTsaS8E">交流群</a> ·
   <a href="https://github.com/CISSIOS/WuyouSign/issues/new/choose">反馈问题</a> ·
   <a href="https://wuyouqian.top">官网</a>
@@ -24,7 +25,9 @@
 
 ## 这是什么
 
-一个跑在 iPhone 上的签名工具。你用自己的 Apple ID 登录，导入一个 IPA，它在设备本地完成重签和安装，全程不需要一台电脑连着。
+一套工具，两个客户端：iPhone 上本地签名、安装、续签；Mac 上做重签、装机、体检和配对文件。
+
+iPhone 端跑在设备本地，不用一直连着电脑。你用自己的 Apple ID 登录，导入一个 IPA，它在本机完成重签和安装。
 
 它解决的是免费开发者证书那个最烦的问题：签出来的应用 7 天就失效。无忧签记着每个应用当初是谁签的，到期前用同一个账号重新签一次，不用你重新登录、重新找包。
 
@@ -227,11 +230,32 @@ iOS 不允许随便一个 App 往系统里装东西。要装，得先有一份�
 
 ## 下载
 
-最新安装包在 [Releases](https://github.com/CISSIOS/WuyouSign/releases/latest)，文件名 `WuyouSign_版本号.ipa`，版本号和[官网](https://wuyouqian.top)一致。
+两个平台分开取，版本号和[官网](https://wuyouqian.top)一致：
 
-包是**未签名**的，拿你自己的 Apple ID 重签。里面没有任何他人证书，这也是它可以公开分发的原因。
+| 平台 | 当前版本 | 文件 | Release |
+| --- | --- | --- | --- |
+| iOS | 9.9.57 | `WuyouSign_9.9.57.ipa` | [`v9.9.57`](https://github.com/CISSIOS/WuyouSign/releases/tag/v9.9.57) |
+| macOS | 2.3.3 | `WuyouSign_macOS_2.3.3.dmg` | [`mac-v2.3.3`](https://github.com/CISSIOS/WuyouSign/releases/tag/mac-v2.3.3) |
 
-第一次装进手机，需要借助一个已经能签名的工具（AltStore、SideStore，或者先用电脑版无忧签装一次），之后就能在手机上自己给自己装。
+iOS 包是**未签名**的，拿你自己的 Apple ID 重签。里面没有任何他人证书，这也是它可以公开分发的原因。
+
+第一次装进手机，需要借助一个已经能签名的工具（AltStore、SideStore，或者先用 Mac 版装一次），之后就能在手机上自己给自己装。
+
+## Mac 客户端
+
+Mac 版是桌面工作台：申请/导入证书、重签 IPA、把已签名包直接装到真机、安装包体检、设备体检，以及给低版本 iPhone 生成配对文件。密码和签名材料只在当次签名时进内存，不落盘、不上传。
+
+要求 macOS 14.0 及以上，Universal 二进制，Apple 芯片和 Intel 都是原生运行。
+
+最新包：[`WuyouSign_macOS_2.3.3.dmg`](https://github.com/CISSIOS/WuyouSign/releases/tag/mac-v2.3.3)
+
+2.3.3 主要修了设备页「已插线、已解锁、已信任，却一直显示隧道待建立」的误报；已签且未到期的包直接复用，不重复申请证书、不重复占 Apple ID 配额；安装包体检改用完整 `codesign` 校验，能识别残签包；工作台可直接安装已签名 IPA，安装过程可取消。
+
+应用没有走 Apple 公证。第一次打开在图标上右键 → 打开；如果仍提示已损坏，在终端执行：
+
+```bash
+xattr -dr com.apple.quarantine /Applications/无忧签.app
+```
 
 ## 官方源
 
@@ -295,8 +319,9 @@ QQ 群 **884822696**：[点此直接加群](https://qm.qq.com/q/IbhkTsaS8E)
 ```
 source/apps.json            官方源包，可以直接手动导入
 source/icon-blackgold.png   源图标
+release/                    当前 iOS 安装包与 macOS DMG，发版时由脚本提交
 .github/ISSUE_TEMPLATE/     问题反馈模板
-.github/workflows/          推 tag 时自动把上线版本挂到 Release
+.github/workflows/          推 iOS v* 或 macOS mac-v* tag 时自动建 Release
 tools/gen-source.py         早期生成源包的脚本，现在由官网动态生成
 ```
 

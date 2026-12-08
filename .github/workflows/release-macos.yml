@@ -1,0 +1,45 @@
+name: 发布 macOS 版本
+
+# 推 mac-v 开头的 tag，把当前上线的 macOS 安装包挂到 GitHub Release。
+# 和 iOS 一样：包不进 history 的自动产物，而是随版本提交到 release/，CI 只负责挂上去。
+on:
+  push:
+    tags:
+      - 'mac-v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 取版本号
+        id: ver
+        run: echo "version=${GITHUB_REF_NAME#mac-v}" >> "$GITHUB_OUTPUT"
+
+      - name: 校验随仓库提交的安装包
+        run: |
+          set -euo pipefail
+          src="release/WuyouSign_macOS_latest.dmg"
+          if [ ! -f "$src" ]; then
+            echo "✗ 仓库里没有 $src"
+            exit 1
+          fi
+          size=$(stat -c%s "$src")
+          if [ "$size" -lt 20000000 ]; then
+            echo "✗ 安装包只有 $size 字节，明显不对"
+            exit 1
+          fi
+          mv "$src" "WuyouSign_macOS_${{ steps.ver.outputs.version }}.dmg"
+          echo "安装包 $size 字节，来自仓库 release/"
+
+      - name: 建 Release 并挂上 DMG
+        uses: softprops/action-gh-release@v2
+        with:
+          name: 无忧签 macOS ${{ steps.ver.outputs.version }}
+          body_path: release/MACOS_RELEASE_NOTES.md
+          files: WuyouSign_macOS_*.dmg
+          fail_on_unmatched_files: true
